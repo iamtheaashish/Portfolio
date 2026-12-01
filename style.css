@@ -496,3 +496,40 @@ h2 {
     transition: none;
   }
 }
+
+.setup {
+  margin-bottom: 28px;
+}
+
+.setup-list {
+  margin: 0;
+}
+
+.setup-list div {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.setup-list div:last-child {
+  border-bottom: 0;
+}
+
+.setup-list dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.setup-list dd {
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .setup-list div {
+    grid-template-columns: 85px 1fr;
+    gap: 8px;
+  }
+}
