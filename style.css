@@ -422,6 +422,22 @@ h2 {
   margin-bottom: 10px;
 }
 
+/* Project note */
+.project-note {
+  margin-top: 24px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.project-note strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Project status */
 .project-status {
   display: inline-block;
@@ -444,6 +460,30 @@ h2 {
 
 .site-footer p {
   margin: 0;
+}
+
+/* Setup page */
+.setup {
+  margin: 24px 0;
+}
+
+.setup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 48px;
+  row-gap: 18px;
+}
+
+.setup-item h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.setup-item p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.55;
 }
 
 /* Responsive styles */
@@ -494,42 +534,5 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .card {
     transition: none;
-  }
-}
-
-.setup {
-  margin-bottom: 28px;
-}
-
-.setup-list {
-  margin: 0;
-}
-
-.setup-list div {
-  display: grid;
-  grid-template-columns: 110px 1fr;
-  gap: 12px;
-  padding: 7px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.setup-list div:last-child {
-  border-bottom: 0;
-}
-
-.setup-list dt {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.setup-list dd {
-  margin: 0;
-  font-size: 14px;
-}
-
-@media (max-width: 520px) {
-  .setup-list div {
-    grid-template-columns: 85px 1fr;
-    gap: 8px;
   }
 }
